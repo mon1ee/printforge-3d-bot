@@ -5,6 +5,12 @@ Built as a portfolio project to practice aiogram 3: inline menus,
 screen-style navigation, a step-by-step request form (FSM)
 and admin notifications.
 
+## Screenshots
+
+| Main Menu | Services | Order Confirmation |
+| :---: | :---: | :---: |
+| ![Main Menu](screenshots/main_menu.png) | ![Services](screenshots/services.png) | ![Order Confirmation](screenshots/order_done.png) |
+
 ## Features
 
 - Main menu with inline buttons: Services, FAQ, New request
