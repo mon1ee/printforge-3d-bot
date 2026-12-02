@@ -80,3 +80,5 @@ python bot/main.py
 
 PrintForge 3D is a fictional studio. All texts, services and prices
 are for demonstration purposes only.
+
+(Jay, Jay, J-J-J-Jay, heute ist Bunnyparty)
