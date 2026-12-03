@@ -2,14 +2,9 @@
 
 ![Python](https://shields.io)
 ![aiogram](https://shields.io)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![License: MIT](https://shields.io)
 
-A demo Telegram bot for a fictional 3D printing studio...
-
-A demo Telegram bot for a fictional 3D printing studio.
-Built as a portfolio project to practice aiogram 3: inline menus,
-screen-style navigation, a step-by-step request form (FSM)
-and admin notifications.
+A demo Telegram bot for a fictional 3D printing studio. Built as a portfolio project to practice aiogram 3: inline menus, screen-style navigation, a step-by-step request form (FSM) and admin notifications.
 
 ## Screenshots
 
