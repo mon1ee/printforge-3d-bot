@@ -1,5 +1,4 @@
 # PrintForge 3D — Telegram Bot
-# PrintForge 3D — Telegram Bot
 
 ![Python](https://shields.io)
 ![aiogram](https://shields.io)
